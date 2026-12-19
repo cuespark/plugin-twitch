@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-twitch/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-twitch/releases/download/v0.2.0-alpha.9/plugin-twitch.zip",
-  "sha256": "514fff417daabe4a6732819d01e66a8e401810b7304ed2510da2d40b7aa0fe48"
+  "sha256": "f2188925ccb22ec6f4b0f506b3acbe00a8f3acbc942e73fcb54e4180973a2819"
 }
